@@ -1,0 +1,80 @@
+body {
+	background-color:lightcyan;
+	
+}
+.menu{
+	padding: 0;
+	margin: 0;
+	list-style: none;
+	display: flex; 
+}
+
+.menu-btn{
+	display: block;
+	font-size: 24px;
+	color: black;
+	text-decoration: none;
+	padding-right: 25px;
+}
+
+.header{
+	display : flex;
+	align-items: center;
+}
+
+.menu-btn:hover{
+	background-color:white;
+}
+
+.active{
+	background-color:white;
+    
+}
+/* Ґоловна сторінка */
+
+.picture{
+	float: right;
+}
+
+.title{
+color: red;
+font-size: 123px;
+font-family: Comic Sans MS;
+}
+
+
+
+
+
+
+
+.btn{
+	Width: 140px;
+	height: 60px;
+	font-family: verdana;
+	font-size: 18px;
+	border-radius: 6px;
+	background-color: white;
+	border: 4px double blue;
+}
+
+
+.tovars {
+	text-align: center;
+}
+
+
+.list{
+list-style: none;
+}
+
+.roblaxu{
+	transition: all 1.5s;
+}
+
+.roblaxu:hover {
+	transform: rotate(1turn);
+}
+
+.avtar {
+	float: right;
